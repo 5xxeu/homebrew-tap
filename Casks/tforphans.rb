@@ -1,24 +1,24 @@
 # Written by scripts/cask.sh in 5xxeu/tforphans on each release. DO NOT EDIT.
 cask "tforphans" do
-  version "0.1.36"
+  version "0.1.37"
 
   on_macos do
     on_arm do
-      sha256 "27fb399881ae1b603ba5422f0b841a44e520ccb98235f88bfb4a40ac3db68b07"
+      sha256 "a5a1608c107ff0d312102e21d0b8435c6239b4b94ce8cd2da88ae38df6d0e45c"
       url "https://github.com/5xxeu/tforphans/releases/download/v#{version}/tforphans_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "95eec189f672beb026de69eb23c572b2cb07e8eaa441ed9c793c38d6a702c866"
+      sha256 "9c18ac9e1c56f48fe75f08207b65f3a674b4418629ca3af3675e633c72db7ea1"
       url "https://github.com/5xxeu/tforphans/releases/download/v#{version}/tforphans_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0a7cf00233282944d8bdf65088961a02538b531e6f66e52575b77cf2ed18534e"
+      sha256 "6815fc8d1299c6ae47e310bd84ff973c5b4abd649c5b002fc77575f4fe3b9fe8"
       url "https://github.com/5xxeu/tforphans/releases/download/v#{version}/tforphans_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "727cb200bd75002dc76d0d361251f4bfd8528b0ce78a10a3e7b2cc2bd02edaf1"
+      sha256 "d358d8470dea3e4e2b7072cf7b5505a102c8275e03a96de60643a498c11da686"
       url "https://github.com/5xxeu/tforphans/releases/download/v#{version}/tforphans_#{version}_linux_amd64.tar.gz"
     end
   end
